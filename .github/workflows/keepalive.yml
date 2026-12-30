@@ -1,0 +1,12 @@
+name: keepalive
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping API health
+        run: |
+          curl -fsS --max-time 90 "${{ secrets.AURA_HEALTH_URL }}" || true

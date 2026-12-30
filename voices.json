@@ -1,0 +1,82 @@
+[
+ {
+  "id": "yasr",
+  "name": "ياسر",
+  "gender": "male",
+  "age": "شاب",
+  "character": "شاب مصري سريع",
+  "f0_hz": 146.4
+ },
+ {
+  "id": "hasan",
+  "name": "حسن",
+  "gender": "male",
+  "age": "متوسط",
+  "character": "راوي هادي",
+  "f0_hz": 125.3
+ },
+ {
+  "id": "emad",
+  "name": "عماد",
+  "gender": "male",
+  "age": "متوسط",
+  "character": "واثق",
+  "f0_hz": 131.2
+ },
+ {
+  "id": "sayed",
+  "name": "سيد",
+  "gender": "male",
+  "age": "مسن",
+  "character": "مسن حكّاء",
+  "f0_hz": 116.4
+ },
+ {
+  "id": "maha",
+  "name": "مها",
+  "gender": "female",
+  "age": "شابة",
+  "character": "ناعم",
+  "f0_hz": 222.2
+ },
+ {
+  "id": "sara",
+  "name": "سارة",
+  "gender": "female",
+  "age": "شابة",
+  "character": "شابة سريعة",
+  "f0_hz": 243.7
+ },
+ {
+  "id": "tarek",
+  "name": "طارق",
+  "gender": "male",
+  "age": "شاب",
+  "character": "ممثل درامي",
+  "f0_hz": 156.7
+ },
+ {
+  "id": "nadia",
+  "name": "نادية",
+  "gender": "female",
+  "age": "متوسطة",
+  "character": "واثقة",
+  "f0_hz": 196.6
+ },
+ {
+  "id": "zeinat",
+  "name": "زينات",
+  "gender": "female",
+  "age": "مسنة",
+  "character": "مسنة",
+  "f0_hz": 167.1
+ },
+ {
+  "id": "hoda",
+  "name": "هدى",
+  "gender": "female",
+  "age": "شابة",
+  "character": "راوية قصص",
+  "f0_hz": 217.5
+ }
+]
